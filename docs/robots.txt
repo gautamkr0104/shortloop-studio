@@ -1,0 +1,4 @@
+﻿User-agent: *
+Allow: /
+
+Sitemap: https://gautamkr0104.github.io/shortloop-studio/sitemap.xml

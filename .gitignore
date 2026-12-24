@@ -1,0 +1,14 @@
+﻿# Python
+__pycache__/
+*.pyc
+
+# Render working files
+*_frames/
+samples/work/preview*/
+samples/work/test_tts.mp3
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

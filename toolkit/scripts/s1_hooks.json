@@ -1,0 +1,53 @@
+{
+  "slug": "01-hooks",
+  "title": "Your first 3 seconds are leaking views",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+14%",
+  "gap": 0.46,
+  "poster_time": 9.0,
+  "scenes": [
+    {
+      "layout": "big", "style": "lime", "kicker": "THE 3-SECOND RULE",
+      "voice": "Your first three seconds are leaking views. Here's how to plug the leak.",
+      "text": "Your first *3 seconds* are *leaking views*.",
+      "size": 122
+    },
+    {
+      "layout": "strike", "style": "cream", "kicker": "THE MISTAKE",
+      "voice": "Most creators open with: hey guys, welcome back to my channel.",
+      "label": "YOUR INTRO", "quote": "Hey guys, welcome back to my channel!",
+      "stamp": "CUT IT", "note": "Start mid-stakes instead."
+    },
+    {
+      "layout": "big", "style": "ink", "kicker": "THE FIX",
+      "voice": "Instead, start mid-stakes. Drop the viewer into the result, the mistake, or the question.",
+      "text": "Start *mid-stakes*.",
+      "size": 150, "sub": "Result. Mistake. Question."
+    },
+    {
+      "layout": "formula", "style": "cream", "kicker": "HOOK FORMULAS",
+      "voice": "Steal these three hooks. The result. The mistake. The question.",
+      "title": "3 hooks that don't beg for attention.",
+      "items": [
+        {"n": "01", "label": "THE RESULT", "line": "\"This took me 6 months.\""},
+        {"n": "02", "label": "THE MISTAKE", "line": "\"Don't film before this.\""},
+        {"n": "03", "label": "THE QUESTION", "line": "\"Why does nobody talk about this?\""}
+      ]
+    },
+    {
+      "layout": "timeline", "style": "ink", "kicker": "THEN DELIVER",
+      "voice": "Then deliver on the promise in the next ten seconds. A hook without a payoff is just clickbait.",
+      "title": "Hook now. Payoff in 10 seconds.",
+      "points": [["0s", "PROMISE"], ["3s", "HOOK"], ["10s", "PAYOFF"]],
+      "callout": "No payoff = clickbait."
+    },
+    {
+      "layout": "cta", "style": "lime", "kicker": "SHORTLOOP STUDIO",
+      "voice": "That's the edit. Want eight Shorts like this from your next long video? ShortLoop Studio. Your first two are free.",
+      "title": "Your next long video, cut into a week of Shorts.",
+      "offer": "First 2 Shorts are free.",
+      "url": "gautamkr0104.github.io/shortloop-studio",
+      "contact": "0104.gautam@gmail.com  ·  @gautam_kumar_0104"
+    }
+  ]
+}

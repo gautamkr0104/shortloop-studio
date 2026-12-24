@@ -1,0 +1,58 @@
+{
+  "slug": "03-sponsor-pitch",
+  "title": "Your sponsor pitch is boring",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+10%",
+  "gap": 0.46,
+  "poster_time": 1.5,
+  "scenes": [
+    {
+      "layout": "inbox", "style": "cream", "kicker": "THE PITCH",
+      "voice": "Small creators don't lose sponsors because they're small. They lose them because their pitch is boring.",
+      "to": "partnerships@brand.com", "subject": "Sponsor my channel?",
+      "lines": ["Hi team,", "I have 2,000 subscribers. Please sponsor my channel. I will make a video.", "Thanks!"],
+      "reply": "No reply."
+    },
+    {
+      "layout": "big", "style": "ink", "kicker": "WHAT BRANDS BUY",
+      "voice": "Brands don't sponsor channels. They buy audiences that match their customer.",
+      "text": "Brands don't buy channels. They buy *audiences*.",
+      "size": 116, "sub": "Make the match obvious."
+    },
+    {
+      "layout": "list", "style": "lime", "kicker": "THE 4-LINE PITCH",
+      "voice": "Your pitch needs four things. Your real numbers. Who watches you. One specific video idea. And the result the brand gets.",
+      "title": "The 4-line pitch.",
+      "items": [
+        "Real numbers: screenshots, not adjectives.",
+        "Who watches: city, age, niche.",
+        "One video idea built for the brand.",
+        "The result they can expect."
+      ]
+    },
+    {
+      "layout": "strike", "style": "coral", "kicker": "NO INFLATED NUMBERS",
+      "voice": "And no inflated reach numbers. Real screenshots from YouTube Studio beat a glossy PDF every time.",
+      "label": "YOUR MEDIA KIT", "quote": "\"10k+ reach across ALL platforms!!\"",
+      "stamp": "PROOF ONLY", "note": "Real screenshots beat flexing."
+    },
+    {
+      "layout": "list", "style": "cream", "kicker": "THE OFFER",
+      "voice": "ShortLoop builds your media kit, sends fifteen personalised brand pitches a month, and tracks every reply.",
+      "title": "Done for you, every month.",
+      "items": [
+        "A custom media kit with your real numbers.",
+        "15 personalised brand pitches a month.",
+        "A live tracker of every brand contacted."
+      ]
+    },
+    {
+      "layout": "cta", "style": "ink", "kicker": "SHORTLOOP STUDIO",
+      "voice": "Want brands to take your channel seriously? ShortLoop Studio. Start with two free Shorts.",
+      "title": "Want brands to take your channel seriously?",
+      "offer": "First 2 Shorts are free.",
+      "url": "gautamkr0104.github.io/shortloop-studio",
+      "contact": "0104.gautam@gmail.com  ·  @gautam_kumar_0104"
+    }
+  ]
+}

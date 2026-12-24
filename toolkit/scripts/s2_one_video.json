@@ -1,0 +1,62 @@
+{
+  "slug": "02-one-video",
+  "title": "One long video = a week of Shorts",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+10%",
+  "gap": 0.46,
+  "poster_time": 7.5,
+  "scenes": [
+    {
+      "layout": "big", "style": "ink", "kicker": "THE MATH",
+      "voice": "You spent ten hours on one video, and it got four hundred views. That's not a content problem. It's a distribution problem.",
+      "text": "1 video. *10 hours.* *400 views.*",
+      "size": 124, "sub": "That's not a content problem. It's a distribution problem."
+    },
+    {
+      "layout": "flow", "style": "lime", "kicker": "THE FIX",
+      "voice": "Every long video already has eight Shorts hidden inside it.",
+      "top": "1 LONG VIDEO", "headline": "8 SHORTS",
+      "labels": ["HOOK", "STORY", "TIP", "MISTAKE", "MYTH", "TOOL", "BEFORE", "AFTER"]
+    },
+    {
+      "layout": "formula", "style": "cream", "kicker": "STEP 01",
+      "voice": "Step one: pull out the sharpest thirty second moments. The result, the mistake, and the hot take.",
+      "title": "Find the moments that stand alone.",
+      "items": [
+        {"n": "01", "label": "THE RESULT", "line": "The moment the viewer sees the win."},
+        {"n": "02", "label": "THE MISTAKE", "line": "The line that makes people go, oh, that's me."},
+        {"n": "03", "label": "THE HOT TAKE", "line": "One opinion you'd defend at dinner."}
+      ]
+    },
+    {
+      "layout": "big", "style": "coral", "kicker": "STEP 02",
+      "voice": "Step two: open each one with a three second hook, not a greeting. No hey guys on Shorts.",
+      "text": "Open with a *3-second hook*. Not a greeting.",
+      "size": 110, "sub": "No \"hey guys\" on Shorts."
+    },
+    {
+      "layout": "list", "style": "lime", "kicker": "STEP 03",
+      "voice": "Step three: caption every word. People scroll with sound off, so keep captions bold, synced and short.",
+      "title": "Caption every word.",
+      "items": [
+        "People scroll with sound off.",
+        "Bold 2 to 4 word chunks, synced to the voice.",
+        "One idea per line. No paragraphs."
+      ]
+    },
+    {
+      "layout": "big", "style": "cream", "kicker": "STEP 04",
+      "voice": "Step four: post two a day for four days, and link each Short back to the full video.",
+      "text": "Two a day. *Link back* to the full video.",
+      "size": 116
+    },
+    {
+      "layout": "cta", "style": "coral", "kicker": "SHORTLOOP STUDIO",
+      "voice": "That's ShortLoop. You film one video. We turn it into a week of Shorts. Your first two are free.",
+      "title": "One recording. A week of uploads.",
+      "offer": "First 2 Shorts are free.",
+      "url": "gautamkr0104.github.io/shortloop-studio",
+      "contact": "0104.gautam@gmail.com  ·  @gautam_kumar_0104"
+    }
+  ]
+}
