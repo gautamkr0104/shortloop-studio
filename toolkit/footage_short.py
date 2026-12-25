@@ -254,8 +254,10 @@ def build_ass(spec: dict, offsets: list[float], clip_durs: list[float], tokens: 
     ass.append("Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
                "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, "
                "Shadow, Alignment, MarginL, MarginR, MarginV, Encoding")
+    # Spacing MUST stay 0: libass/DirectWrite falls back to unshaped glyphs (dotted circles)
+    # for Devanagari conjuncts when letter-spacing is non-zero.
     ass.append(f"Style: Kick,Nirmala UI,{kicker_size},&H00{DARK_BGR},&H000000FF,&H00{accent_bgr},&H00000000,"
-               f"-1,0,0,0,100,100,1,0,3,11,0,7,90,90,0,1")
+               f"-1,0,0,0,100,100,0,0,3,11,0,7,90,90,0,1")
     ass.append(f"Style: Hook,Nirmala UI,{hook_size},&H00{WHITE_BGR},&H000000FF,&H00{DARK_BGR},&H99000000,"
                f"-1,0,0,0,100,100,0,0,1,10,5,7,90,90,0,1")
     badge_cfg = spec.get("badges", {})
@@ -263,7 +265,7 @@ def build_ass(spec: dict, offsets: list[float], clip_durs: list[float], tokens: 
     badge_x = int(badge_cfg.get("x", 64))
     badge_y = int(badge_cfg.get("y", 150))
     ass.append(f"Style: Badge,Nirmala UI,{badge_size},&H00{DARK_BGR},&H000000FF,&H00{accent_bgr},&H00000000,"
-               f"-1,0,0,0,100,100,1,0,3,12,0,7,90,90,0,1")
+               f"-1,0,0,0,100,100,0,0,3,12,0,7,90,90,0,1")
     ass.append(f"Style: Cap,Nirmala UI,{cap_size},&H00{WHITE_BGR},&H000000FF,&H00{DARK_BGR},&H99000000,"
                f"-1,0,0,0,100,100,0,0,1,5,3,2,60,60,0,1")
     ass.append("")
