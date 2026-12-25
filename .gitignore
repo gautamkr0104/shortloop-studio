@@ -12,3 +12,8 @@ samples/work/test_tts.mp3
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Private: client footage, leads, outreach copy (never publish)
+clients/
+outreach/
+HANDOVER*.md
