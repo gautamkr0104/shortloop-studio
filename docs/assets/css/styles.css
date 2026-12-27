@@ -1254,3 +1254,7 @@ h1, h2, h3, p { margin-top: 0; }
   .js [data-reveal] { opacity: 1; transform: none; transition: none; }
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
+
+/* 27 Dec: second pay-note line + inline link */
+.pay-note p + p { margin-top: 10px; }
+.pay-note a { color: var(--ink); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
