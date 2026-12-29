@@ -1255,6 +1255,75 @@ h1, h2, h3, p { margin-top: 0; }
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
 
-/* 27 Dec: second pay-note line + inline link */
-.pay-note p + p { margin-top: 10px; }
-.pay-note a { color: var(--ink); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+/* 29 Dec: Services section — Editing / Website / QR menu */
+.services { padding-top: 70px; padding-bottom: 72px; }
+.services .section-head { margin-bottom: 42px; }
+.services .section-head h2 { font-size: clamp(2.4rem, 9vw, 4rem); line-height: 1.06; }
+.service-grid { display: grid; gap: 18px; grid-template-columns: 1fr; }
+.service-card {
+  position: relative;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  padding: 26px 24px 30px;
+  overflow: hidden;
+  background-image: radial-gradient(rgba(0,0,0,0.03) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.service-card::before {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(200,255,61,0.10) 0%, transparent 55%, rgba(255,90,54,0.06) 100%);
+  pointer-events: none;
+}
+.service-card .svc-head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.service-card .svc-num {
+  width: 34px; height: 34px; border-radius: 10px;
+  background: var(--ink); color: var(--cream);
+  font-family: var(--font-mono); font-weight: 700; font-size: 15px;
+  display: grid; place-items: center;
+}
+.service-card h3 { margin: 0 0 4px; font-family: var(--font-display); font-size: clamp(1.35rem, 4vw, 1.9rem); letter-spacing: -0.02em; }
+.service-card .svc-price {
+  margin-left: auto;
+  font-family: var(--font-display); font-weight: 700;
+  font-size: clamp(1.25rem, 4vw, 1.7rem);
+  color: var(--coral);
+}
+.service-card p { margin: 0 0 20px; color: var(--body); font-size: 1rem; line-height: 1.55; }
+.service-card .btn { width: 100%; text-align: center; }
+.service-card .proof { margin-top: 14px; font-size: 0.92rem; color: var(--muted); }
+.service-card .proof a { color: var(--ink); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.service-card .proof a:hover { color: var(--coral); }
+
+.services .svc-hero {
+  grid-column: 1 / -1;
+  background: var(--ink); color: var(--cream);
+  border-radius: 30px;
+  padding: 56px 32px 48px;
+  display: grid; gap: 22px;
+  position: relative; overflow: hidden;
+}
+.services .svc-hero::before {
+  content: ""; position: absolute; top: -40px; right: -40px; width: 260px; height: 260px;
+  background: radial-gradient(circle, rgba(200,255,61,0.18) 0%, transparent 60%); pointer-events: none; border-radius: 50%;
+}
+.services .svc-hero .khaki { position: absolute; top: -26px; right: 24px; }
+.services .svc-hero .khaki span {
+  display: inline-block; border: 2px solid var(--lime); color: var(--lime);
+  font-family: var(--font-mono); font-weight: 700; font-size: 13px; letter-spacing: 0.14em;
+  padding: 6px 12px; border-radius: 8px; text-transform: uppercase;
+}
+.services .svc-hero h2 { margin: 0; font-family: var(--font-display); font-size: clamp(2.6rem, 10vw, 4.6rem); line-height: 1.02; letter-spacing: -0.03em; color: var(--cream); }
+.services .svc-hero p { color: var(--muted-light); font-size: 1.05rem; line-height: 1.6; margin: 0; max-width: 42ch; }
+.services .svc-hero .cta { display: flex; gap: 12px; }
+.services .svc-hero .btn { width: auto; }
+
+@media (min-width: 700px) {
+  .service-grid { grid-template-columns: repeat(3, 1fr); }
+  .services .svc-hero { grid-template-columns: 1fr auto; align-items: center; padding: 64px 48px 56px; }
+  .services .svc-hero .khaki { position: static; }
+  .services .svc-hero .cta { justify-content: flex-end; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .service-card::before { opacity: 0; }
+}
