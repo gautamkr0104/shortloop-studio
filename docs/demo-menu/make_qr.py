@@ -121,7 +121,7 @@ def build_standee(qr_img: Image.Image) -> Image.Image:
     f_foot_b = font("BricolageGrotesque.ttf", 34, "SemiBold")
     f_foot = font("Inter.ttf", 24, "Medium")
     d.text((W // 2, bar_y + 50), "Digital menu by ShortLoop Studio", font=f_foot_b, fill="#FFF7ED", anchor="mm")
-    d.text((W // 2, bar_y + 98), "Want this for your café?  ₹499  ·  WhatsApp +91 92976 90201", font=f_foot, fill=GOLD, anchor="mm")
+    d.text((W // 2, bar_y + 98), "Want this for your café?  ₹499  ·  shortloop-studio", font=f_foot, fill=GOLD, anchor="mm")
 
     # little "sample" corner tag
     f_sample = font("Inter.ttf", 20, "SemiBold")
